@@ -1,0 +1,337 @@
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --font-size: 14px;
+  
+  /* CareBridge Color Palette - Light Theme */
+  --cb-900: #03045E;
+  --cb-800: #023E8A;
+  --cb-700: #0077B6;
+  --cb-600: #0096C7;
+  --cb-500: #00B4D8;
+  --cb-400: #48CAE4;
+  --cb-300: #90E0EF;
+  --cb-200: #ADE8F4;
+  --cb-100: #CAF0F8;
+  --cb-50: #E7F7FD;
+  
+  /* Semantic Color Tokens - Light Theme */
+  --background: #ffffff;
+  --foreground: #1a202c;
+  --card: #ffffff;
+  --card-foreground: #1a202c;
+  --popover: #ffffff;
+  --popover-foreground: #1a202c;
+  --primary: var(--cb-700);
+  --primary-hover: var(--cb-800);
+  --primary-foreground: #ffffff;
+  --secondary: var(--cb-100);
+  --secondary-hover: var(--cb-200);
+  --secondary-foreground: var(--cb-900);
+  --muted: #f7fafc;
+  --muted-foreground: #718096;
+  --accent: var(--cb-200);
+  --accent-foreground: var(--cb-900);
+  --destructive: #e53e3e;
+  --destructive-foreground: #ffffff;
+  --warning: #dd6b20;
+  --warning-foreground: #ffffff;
+  --success: #38a169;
+  --success-foreground: #ffffff;
+  --info: var(--cb-500);
+  --info-foreground: #ffffff;
+  --border: #e2e8f0;
+  --input: #ffffff;
+  --input-background: #f7fafc;
+  --ring: var(--cb-500);
+  
+  /* Medical Status Colors */
+  --critical: #c53030;
+  --urgent: #dd6b20;
+  --routine: var(--cb-600);
+  --completed: #38a169;
+  
+  /* Spacing System (4pt baseline) */
+  --spacing-1: 0.25rem;  /* 4px */
+  --spacing-2: 0.5rem;   /* 8px */
+  --spacing-3: 0.75rem;  /* 12px */
+  --spacing-4: 1rem;     /* 16px */
+  --spacing-6: 1.5rem;   /* 24px */
+  --spacing-8: 2rem;     /* 32px */
+  --spacing-12: 3rem;    /* 48px */
+  --spacing-16: 4rem;    /* 64px */
+  
+  /* Typography Scale */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 1.875rem;
+  --text-4xl: 2.25rem;
+  
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  
+  /* Border Radius */
+  --radius-sm: 0.375rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+  
+  /* Shadows */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  
+  /* Sidebar */
+  --sidebar: #fafbfc;
+  --sidebar-foreground: #2d3748;
+  --sidebar-primary: var(--cb-700);
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: var(--cb-100);
+  --sidebar-accent-foreground: var(--cb-900);
+  --sidebar-border: #e2e8f0;
+  --sidebar-ring: var(--cb-500);
+}
+
+.dark {
+  /* Dark Theme Surfaces */
+  --background: #0a0e1a;
+  --foreground: #f7fafc;
+  --card: #1a202c;
+  --card-foreground: #f7fafc;
+  --popover: #1a202c;
+  --popover-foreground: #f7fafc;
+  --primary: var(--cb-400);
+  --primary-hover: var(--cb-300);
+  --primary-foreground: var(--cb-900);
+  --secondary: #2d3748;
+  --secondary-hover: #4a5568;
+  --secondary-foreground: #e2e8f0;
+  --muted: #2d3748;
+  --muted-foreground: #a0aec0;
+  --accent: #4a5568;
+  --accent-foreground: #e2e8f0;
+  --destructive: #fc8181;
+  --destructive-foreground: #1a202c;
+  --warning: #f6ad55;
+  --warning-foreground: #1a202c;
+  --success: #68d391;
+  --success-foreground: #1a202c;
+  --info: var(--cb-400);
+  --info-foreground: var(--cb-900);
+  --border: #4a5568;
+  --input: #2d3748;
+  --input-background: #2d3748;
+  --ring: var(--cb-400);
+  
+  /* Medical Status Colors - Dark */
+  --critical: #fc8181;
+  --urgent: #f6ad55;
+  --routine: var(--cb-400);
+  --completed: #68d391;
+  
+  /* Sidebar - Dark */
+  --sidebar: #1a202c;
+  --sidebar-foreground: #f7fafc;
+  --sidebar-primary: var(--cb-400);
+  --sidebar-primary-foreground: var(--cb-900);
+  --sidebar-accent: #2d3748;
+  --sidebar-accent-foreground: #e2e8f0;
+  --sidebar-border: #4a5568;
+  --sidebar-ring: var(--cb-400);
+}
+
+@theme inline {
+  /* CareBridge Palette */
+  --color-cb-900: var(--cb-900);
+  --color-cb-800: var(--cb-800);
+  --color-cb-700: var(--cb-700);
+  --color-cb-600: var(--cb-600);
+  --color-cb-500: var(--cb-500);
+  --color-cb-400: var(--cb-400);
+  --color-cb-300: var(--cb-300);
+  --color-cb-200: var(--cb-200);
+  --color-cb-100: var(--cb-100);
+  --color-cb-50: var(--cb-50);
+  
+  /* Semantic Colors */
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-hover: var(--secondary-hover);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-warning: var(--warning);
+  --color-warning-foreground: var(--warning-foreground);
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-info: var(--info);
+  --color-info-foreground: var(--info-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-input-background: var(--input-background);
+  --color-ring: var(--ring);
+  
+  /* Medical Status */
+  --color-critical: var(--critical);
+  --color-urgent: var(--urgent);
+  --color-routine: var(--routine);
+  --color-completed: var(--completed);
+  
+  /* Border Radius */
+  --radius-sm: var(--radius-sm);
+  --radius-md: var(--radius-md);
+  --radius-lg: var(--radius-lg);
+  --radius-xl: var(--radius-xl);
+  
+  /* Sidebar */
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+}
+
+/**
+ * Medical Typography System
+ */
+@layer base {
+  :where(:not(:has([class*=" text-"]), :not(:has([class^="text-"])))) {
+    h1 {
+      font-size: var(--text-3xl);
+      font-weight: var(--font-weight-bold);
+      line-height: 1.2;
+      color: var(--foreground);
+    }
+
+    h2 {
+      font-size: var(--text-2xl);
+      font-weight: var(--font-weight-semibold);
+      line-height: 1.3;
+      color: var(--foreground);
+    }
+
+    h3 {
+      font-size: var(--text-xl);
+      font-weight: var(--font-weight-semibold);
+      line-height: 1.4;
+      color: var(--foreground);
+    }
+
+    h4 {
+      font-size: var(--text-lg);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.4;
+      color: var(--foreground);
+    }
+
+    h5 {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+      color: var(--foreground);
+    }
+
+    h6 {
+      font-size: var(--text-sm);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+      color: var(--muted-foreground);
+    }
+
+    p {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-normal);
+      line-height: 1.6;
+      color: var(--foreground);
+    }
+
+    label {
+      font-size: var(--text-sm);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+      color: var(--foreground);
+    }
+
+    button {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    input, textarea, select {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-normal);
+      line-height: 1.5;
+    }
+
+    .caption {
+      font-size: var(--text-xs);
+      font-weight: var(--font-weight-normal);
+      line-height: 1.4;
+      color: var(--muted-foreground);
+    }
+  }
+}
+
+/* Medical-specific utility classes */
+@layer utilities {
+  .status-critical {
+    @apply bg-red-50 text-red-800 border-red-200 dark:bg-red-900/20 dark:text-red-300 dark:border-red-800;
+  }
+  
+  .status-urgent {
+    @apply bg-orange-50 text-orange-800 border-orange-200 dark:bg-orange-900/20 dark:text-orange-300 dark:border-orange-800;
+  }
+  
+  .status-routine {
+    @apply bg-cb-50 text-cb-800 border-cb-200 dark:bg-cb-900/20 dark:text-cb-300 dark:border-cb-800;
+  }
+  
+  .status-completed {
+    @apply bg-green-50 text-green-800 border-green-200 dark:bg-green-900/20 dark:text-green-300 dark:border-green-800;
+  }
+
+  .medical-card {
+    @apply bg-card border border-border rounded-lg shadow-sm hover:shadow-md transition-shadow;
+  }
+  
+  .medical-header {
+    @apply border-b border-border bg-muted/50 px-4 py-3 rounded-t-lg;
+  }
+}
+
+html {
+  font-size: var(--font-size);
+}
